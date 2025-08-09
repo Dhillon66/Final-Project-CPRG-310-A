@@ -1,0 +1,134 @@
+body {
+  margin: 0;
+}
+
+.topnav {
+  display: flex;
+  align-items: center; /* vertical center */
+  background-color: black;
+  height: 56px; /* fixed height */
+  overflow: hidden;
+}
+
+.brand-name {
+  padding-left: 16px; /* space from left edge */
+  color: #cdc69a;
+  font-size: 36px;
+  font-weight: 600;
+  font-family: 'Georgia', serif;
+  letter-spacing: 1px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  padding-right: 16px;
+  text-transform: uppercase;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.4);
+  transition: color 0.3s ease;
+  cursor: default;
+  user-select: none;
+}
+
+/* New container for nav links & buttons */
+.nav-items {
+  margin-left: auto;  /* push nav items to right */
+  display: flex;
+  align-items: center;
+}
+
+.nav-link {
+  color: white;
+  padding: 0 16px;
+  font-size: 26px;
+  display: flex;
+  align-items: center; /* vertical center */
+  height: 100%;
+  text-decoration: none;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  cursor: pointer;
+}
+
+.nav-link:hover {
+  background-color: #228B22;
+  color: #fff;
+}
+
+.active-link {
+  background-color: green;
+  color: white;
+}
+
+.brand-name:hover {
+  color: #ffffff;
+}
+
+.icon {
+  background-color: black;
+  color: white;
+  padding: 20px 10px;
+  font-size: 26px;
+  border: none;
+  cursor: pointer;
+  margin-left: 8px; /* a bit of space from last link */
+}
+
+.icon:hover {
+  background-color: green;
+}
+
+/* Signout button styled like nav-link */
+.nav-link.signout-btn {
+  all: unset;
+  cursor: pointer;
+  padding: 0 16px;
+  font-size: 26px;
+  display: flex;
+  align-items: center;
+  height: 100%;
+  color: white;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.nav-link.signout-btn:hover {
+  background-color: #228B22;
+  color: #fff;
+}
+
+@media screen and (max-width: 600px) {
+  .topnav {
+    flex-wrap: wrap;
+    height: auto;
+    padding: 5px 0;
+  }
+  
+  .nav-items {
+    margin-left: 0;
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .nav-link {
+    display: none;
+  }
+  
+  .nav-link.active-link {
+    display: none;
+  }
+  
+  .icon {
+    display: block;
+    margin-left: auto;
+  }
+  
+  .topnav.responsive .nav-link {
+    display: flex;
+    width: 100%;
+    padding: 10px 16px;
+    box-sizing: border-box;
+    justify-content: flex-start;
+  }
+  
+  .brand-name {
+    width: 100%;
+    padding: 10px 16px;
+    text-align: left;
+  }
+}

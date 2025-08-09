@@ -1,0 +1,103 @@
+/* Reset and base */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f7fa;
+  color: #333;
+}
+
+h1, h3, p {
+  margin: 0 0 10px 0;
+}
+
+h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #2c3e50;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+#dashboardContainer {
+  display: flex;
+  max-width: 900px;
+  margin: 0 auto;
+  background: white;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+#leftContainer {
+  flex: 1 1 40%;
+  background-color: #228B22; /* green */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+#leftContainer img {
+  max-width: 180px;
+  width: 100%;
+  border-radius: 50%;
+  box-shadow: 0 0 15px rgba(0,0,0,0.25);
+  object-fit: cover;
+}
+
+#rightContainer {
+  flex: 1 1 60%;
+  padding: 40px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+#rightContainer h3, #rightContainer p {
+  font-size: 1.25rem;
+  font-weight: 500;
+  margin-bottom: 12px;
+  color: #2c3e50;
+}
+
+#rightContainer span {
+  font-weight: 700;
+  color: #1b3a13;
+  text-transform: uppercase;
+}
+
+/* Message for login UI */
+h1 {
+  max-width: 600px;
+  margin: 60px auto;
+  color: #555;
+  font-weight: 600;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  #dashboardContainer {
+    flex-direction: column;
+    max-width: 90%;
+  }
+
+  #leftContainer, #rightContainer {
+    flex: none;
+    padding: 30px 20px;
+  }
+
+  #leftContainer img {
+    max-width: 140px;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+    margin: 40px auto;
+  }
+
+  #rightContainer h3, #rightContainer p {
+    font-size: 1.1rem;
+  }
+}
